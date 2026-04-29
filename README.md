@@ -6,4 +6,3 @@ b=datetime.now(a)
 print(b)
 for i in pytz.all_timezones:
     print(i)
-    
